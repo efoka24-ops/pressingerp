@@ -1,5 +1,6 @@
 :root{--paper:#F4F2EC;--card:#fff;--panel:#FBFAF7;--line:#E2DFD7;--line2:#EEEBE4;--ink:#16181A;--ink2:#3E4245;--muted:#6B6F72;--accent:#1F5F5B;--accent-soft:#E3EFEC;--red:#B3362B;--red-soft:#F8ECEA;--orange:#C27A12;--orange-soft:#FBF1E0;--green:#2F7D4F;--mono:'IBM Plex Mono',ui-monospace,monospace;--sans:'IBM Plex Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{margin:0}
 body{background:var(--paper);color:var(--ink);font:14px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-decoration:none}a:hover{color:var(--ink)}
