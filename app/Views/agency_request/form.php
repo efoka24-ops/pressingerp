@@ -1,5 +1,6 @@
 <div class="form" style="margin-top:12px">
   <h1 style="font-size:24px">Ouvrir mon pressing sur la plateforme</h1>
+  <?= partial('home/_demo', []) ?>
   <span class="muted">Remplissez cette demande. Elle est examinée par l'administrateur de la plateforme ; une fois validée, vous recevez par e-mail votre nom d'utilisateur et un mot de passe provisoire.</span>
   <form method="post" action="/ouvrir-un-pressing" class="card pad form">
     <?= csrf_field() ?>

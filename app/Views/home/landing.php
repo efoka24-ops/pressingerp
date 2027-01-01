@@ -11,10 +11,7 @@
     <b>Guide d'utilisation</b>
     <span class="small muted">Comment utiliser la plateforme, métier par métier : réception, atelier, caisse, livraison, direction. Et comment un client suit sa commande.</span>
   </a>
-  <a class="card pad" href="/demo-pressing-erp.mp4" target="_blank" style="display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit">
-    <b>Vidéo de démonstration</b>
-    <span class="small muted">Le parcours complet d'une commande, du comptoir à la direction, en 3 minutes.</span>
-  </a>
+  <?= partial('home/_demo', []) ?>
   <div class="small center">
     <a href="/login">Espace du personnel</a> · <a href="/ouvrir-un-pressing">Ouvrir mon pressing sur la plateforme</a>
   </div>
